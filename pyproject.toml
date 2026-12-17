@@ -20,4 +20,4 @@ data = ["validation/*/*.csv"]
 comparators = ["manifest.json"]
 
 [tool.setuptools.dynamic]
-dependencies = {file = ["dependencies.txt"]}
+dependencies = {file = ["requirements.txt"]}

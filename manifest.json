@@ -10,7 +10,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "884b8d8ed7fa799f2d4f9c0d5d1d04a6d1b4c74f048825b164ecf6cb6e140acd"
+      "sha256": "67879101eea3bcfc4fcb23aa0c203372ce1f3795d5a06daa974605495c836fe8"
     },
     {
       "path": "beacon/__init__.py",
@@ -151,10 +151,6 @@
     {
       "path": "data/validation/training_evidence/summary.csv",
       "sha256": "939167434015f06e1ba2c0e824354f2f4f0f2705a2d5bba8aecaa30cd504fc37"
-    },
-    {
-      "path": "dependencies.txt",
-      "sha256": "1925ce9fbe10fb9311831c031e09d42cedd4cc019772b5e1c63310996ceb0f72"
     },
     {
       "path": "evaluation/__init__.py",
@@ -466,19 +462,15 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "a525cfdabc978f3bfda79720feccfc58ac61ef7592354ad7e56cbe1219977de8"
+      "sha256": "553457ae2014f8b03a6e54b6d049edca65350680a1d52e0b69e03c1fd09d7260"
     },
     {
       "path": "requirements.txt",
-      "sha256": "fb8eb32e9f451bb11eb7fa6568f79535b41fe8d7f70509a137d7a31209e9e220"
+      "sha256": "1925ce9fbe10fb9311831c031e09d42cedd4cc019772b5e1c63310996ceb0f72"
     },
     {
       "path": "tests/__init__.py",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "tests/equivalence.sbatch",
-      "sha256": "dcaa8aad7e7ad2205337c566a29e7625365ce23cc5d1e5c2b11855401f089c6a"
     },
     {
       "path": "tests/test_bundle.py",

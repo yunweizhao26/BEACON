@@ -7,7 +7,7 @@ BEACON predicts regulator–target links from expression and a partial regulator
 Use Python 3.10.20 and the pinned CUDA environment for numerical reproduction.
 
 ```bash
-python -m pip install -r requirements.txt
+python -m pip install --extra-index-url https://download.pytorch.org/whl/cu130 -r requirements.txt
 python -m pip install --no-deps -e .
 ```
 
@@ -149,7 +149,8 @@ python -m figures.run tables --out results/tables   # includes tab:runtime_stage
 
 ## Tests
 
-Small CPU checks:
+You can run these checks on a CPU. The last check, `tests.test_epochs`, reads
+the training records from the [data bundle](#data).
 
 ```bash
 python -m tests.test_bundle
@@ -170,7 +171,7 @@ python -m tests.test_equivalence --out results/equivalence
 python -m tests.test_evaluation --out results/evaluation_test
 ```
 
-The identity test refits the bundle's identity cases, single fits with one optimization seed, and compares their predictions bitwise; inducing metrics are checked separately. The evaluation test recomputes every key number from the bundle and compares it with `tables/key_numbers.csv` at absolute tolerance 1e-9; it also runs on CPU. Optional [Slurm wrappers](tests/equivalence.sbatch) accept a configurable Python and require your account and partition.
+The identity test refits the bundle's identity cases, single fits with one optimization seed, and compares their predictions bitwise; inducing metrics are checked separately. The evaluation test recomputes every key number from the bundle and compares it with `tables/key_numbers.csv` at absolute tolerance 1e-9; it also runs on CPU.
 
 ## License
 
