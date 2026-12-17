@@ -11,6 +11,21 @@ python -m pip install -r requirements.txt
 python -m pip install --no-deps -e .
 ```
 
+## Reproduce the validation tables on a CPU
+
+To rebuild Supplementary Tables S21–S26, you only need NumPy, pandas and the
+[17 summary files](data/validation) included here. Run these commands from the
+repository root. They do not download the data bundle or fit any models.
+
+```bash
+python -m figures.validation_tables --out results/validation_tables
+python -m unittest tests.test_validation
+```
+
+The test checks all 264 numeric rows against the revised supplement. To
+recompute the summaries from predictions or retrain the models, follow the
+[validation guide](experiments/validation/README.md).
+
 ## Quickstart
 
 BEACON is the mean of three fits with optimization seeds 42, 14 and 100: each candidate pair's score is the mean of the three fits' predictive probabilities. From the release folder, on an allocated GPU node, fit and average the three seeds of the hESC fixed-pool setting:
@@ -21,7 +36,7 @@ python -m experiments.ensemble fixed_pools --dataset 1501 --coverage .8 --split-
 python -m experiments.ensemble external --context k562 --parallel 3 --out results/k562
 ```
 
-`results/quickstart/seed_<seed>/` holds each fit and `results/quickstart/ensemble/` the per-pair mean. Output directories must be absent. Every single fit is a setting of the data bundle's `manifest.json`, and `python -m experiments.run --case <setting>` reruns one. Runners cover fixed pools, sampled pairs, expression controls, SERGIO, K562, T cells, RPE1, influenza-infected TRRUST (five task seeds), the temporal holdout and sensitivity analyses. Comparators are refitted with `python -m comparators.train ... --seed 14` (see [comparator training](comparators/README.md)).
+`results/quickstart/seed_<seed>/` holds each fit and `results/quickstart/ensemble/` the per-pair mean. Output directories must be absent. Each of these quickstart fits is a setting of the data bundle's `manifest.json`, and `python -m experiments.run --case <setting>` reruns one. Runners cover fixed pools, sampled pairs, expression controls, SERGIO, K562, T cells, RPE1, influenza-infected TRRUST (five task seeds), the temporal holdout and sensitivity analyses. Comparators are refitted with `python -m comparators.train ... --seed 14` (see [comparator training](comparators/README.md)).
 
 ## Data
 
@@ -35,7 +50,16 @@ The data bundle is archived at Zenodo, [doi:10.5281/zenodo.23108369](https://doi
 
 ## Tables and figures
 
-Every figure, table body and key number is computed from the bundle's per-seed score files by the commands below; each stochastic method enters as its seed ensemble (`evaluation.seeds`).
+The commands below use the archived bundle for the main tables, figures and
+Supplementary Tables S1–S20. We average predictions over seeds for each
+stochastic method (`evaluation.seeds`). For Tables S21–S26, use the
+[validation guide](experiments/validation/README.md).
+
+To rebuild Table 2 alone, run:
+
+```bash
+python -m figures.run tables --only ablations --out results/ablations
+```
 
 Figures use the lighter paper palette directly. Reverse-edge checks exclude every test pair whose reverse was a known edge, including unlabeled pairs. Fixed-pool specificity ranks each regulator's full test pool with average ties, computes a leave-one-out target consensus before exclusion, and evaluates both APs on the retained pairs. Its identical-order simulation band is empirical; unequal target pools do not guarantee a ratio of one. External specificity compares each regulator's ranking with a leave-one-out consensus of the other evaluated regulators, reports each regulator's own prior-support strata, and uses the mean over 100 random score matrices as its random reference. Mean per-regulator AP is compared with the exact expected AP of a random ranking of each regulator's targets; pooled AP is compared with prevalence. Targets tied at a top-K boundary count fractionally in every top-K endpoint. The T-cell comparisons add exact sign-flip tests over the seven regulators.
 

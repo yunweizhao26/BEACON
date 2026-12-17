@@ -16,6 +16,7 @@ where = ["."]
 include = ["beacon*", "comparators*", "experiments*", "evaluation*", "figures*", "preparation*", "data*", "tests*"]
 
 [tool.setuptools.package-data]
+data = ["validation/*/*.csv"]
 comparators = ["manifest.json"]
 
 [tool.setuptools.dynamic]

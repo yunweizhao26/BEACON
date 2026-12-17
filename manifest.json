@@ -10,7 +10,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "e5c801350c5b3e06e644365b579adb2c45213c63bc12ce7e284587d8b07ec5b6"
+      "sha256": "884b8d8ed7fa799f2d4f9c0d5d1d04a6d1b4c74f048825b164ecf6cb6e140acd"
     },
     {
       "path": "beacon/__init__.py",
@@ -85,6 +85,74 @@
       "sha256": "fab68ba2540ecd887705e036b75c960bf8dfca045c2b6e24cd5df092dfc71e1c"
     },
     {
+      "path": "data/validation/classifiers/agreement.csv",
+      "sha256": "a47d94246b4abefa95dc4d6567a4c31e224d9ee921ede0a5b29e275cdce817e2"
+    },
+    {
+      "path": "data/validation/classifiers/gp_vs_heads.csv",
+      "sha256": "283df86e45657470c4ea938748081c38c6ec16344711b4714f08fc2c5ffe3d75"
+    },
+    {
+      "path": "data/validation/classifiers/summary.csv",
+      "sha256": "abb10a68793597629ce1ef2b98f1c26494473c80d1e26faf37a47f1f2c216d25"
+    },
+    {
+      "path": "data/validation/primary_cells/donor_pairs_paired.csv",
+      "sha256": "61a373f8cf76a48350877d7aea5ec022b9564bff4a16192a9c8c1706b85c6f87"
+    },
+    {
+      "path": "data/validation/primary_cells/donor_pairs_summary.csv",
+      "sha256": "864b79cc0ed11cc98ab24c9e97ff6cccccc4c9c53e966a0cd9070b80942cd7ad"
+    },
+    {
+      "path": "data/validation/primary_cells/paired.csv",
+      "sha256": "f42f7f362b2fb6a34e6f41aa53b85a46de0c0c248c72438923ade10e768cebb6"
+    },
+    {
+      "path": "data/validation/primary_cells/summary.csv",
+      "sha256": "ef91c82205e0bca762c82a7f17dcccd98d6804938b119d59bf0cdad024257d9d"
+    },
+    {
+      "path": "data/validation/rankings/expression_paired.csv",
+      "sha256": "5f626181df8eb11f6efa14a3a58b4c8cfb5791f3e2b97ba4e977033a6b1effd7"
+    },
+    {
+      "path": "data/validation/rankings/expression_summary.csv",
+      "sha256": "d59b7c2e18531485114c590e6fa5d01f08316fa46038570cd2b5e17c31c2126b"
+    },
+    {
+      "path": "data/validation/rankings/full_vs_consensus.csv",
+      "sha256": "8640585fc7748973540adef884e82655869fb149ab1a01e5e745b03f9a325edd"
+    },
+    {
+      "path": "data/validation/rankings/priors.csv",
+      "sha256": "1eef0d71fd374cfc0bfaf1612d29b0b28f8c613a0eb763dad4fbe532a1163df0"
+    },
+    {
+      "path": "data/validation/sampling/external_paired.csv",
+      "sha256": "1c35ecca688b13e4a14755a97f6f5fedb2ab5dc0c5b52b509000b3a0ffdfc8e4"
+    },
+    {
+      "path": "data/validation/sampling/external_summary.csv",
+      "sha256": "120b0955423f8c252a7f239ed8eefa1a0aef314ff4141365766eb6d45e220df5"
+    },
+    {
+      "path": "data/validation/sampling/fixed_summary.csv",
+      "sha256": "e5d1a21678f4a19d103c4a184bbee76b3225d2d5cddff427ff2362be1717d73a"
+    },
+    {
+      "path": "data/validation/training_evidence/beacon_vs_label_popularity.csv",
+      "sha256": "bc2f51b1730f8e0b641e27d4dd6b9082f0594639297107ffa7ab53ed0a849cd9"
+    },
+    {
+      "path": "data/validation/training_evidence/paired.csv",
+      "sha256": "74edf558c9cd5157315a26c4ae6742d0c525b7cc4c19244ef11ea5cff4085f71"
+    },
+    {
+      "path": "data/validation/training_evidence/summary.csv",
+      "sha256": "939167434015f06e1ba2c0e824354f2f4f0f2705a2d5bba8aecaa30cd504fc37"
+    },
+    {
       "path": "dependencies.txt",
       "sha256": "1925ce9fbe10fb9311831c031e09d42cedd4cc019772b5e1c63310996ceb0f72"
     },
@@ -126,7 +194,7 @@
     },
     {
       "path": "evaluation/robustness.py",
-      "sha256": "cd1e30c5aa768e0f5f5083d7e8d8da22a5f95e4884d4fdc864382220f9b7e3b3"
+      "sha256": "10dc8d3b4f413da147c528af6545d4c37dce91afdba6ede0fa4c785667feab2f"
     },
     {
       "path": "evaluation/seeds.py",
@@ -205,6 +273,66 @@
       "sha256": "e57f6f9ef279035be67353a75d98c852bd0b57a65ca29c9a5b27b22a0262ffa0"
     },
     {
+      "path": "experiments/validation/README.md",
+      "sha256": "12d1c787fd9927f54954b86f0d2a5e3d3387e60c7445b10e6fece04d1bb7e39d"
+    },
+    {
+      "path": "experiments/validation/__init__.py",
+      "sha256": "b8a52a8fa8507ef958e7c814c8e48f81a3cc066a94aecdf084e6c8445811c79a"
+    },
+    {
+      "path": "experiments/validation/compare_classifiers.py",
+      "sha256": "3357300c2b3aab5b49f5a8851b21cbed30e57f04824ecb6e9ec6a59415dad57b"
+    },
+    {
+      "path": "experiments/validation/compare_sampling.py",
+      "sha256": "85739e12441056ac924af723047ddcb3e53d1baa8e797f66e046657358c905f8"
+    },
+    {
+      "path": "experiments/validation/compare_training.py",
+      "sha256": "89c21840329a091761842578bb70129e219a114e72a928f98e38cdfdb2ba7003"
+    },
+    {
+      "path": "experiments/validation/donor_pairs.py",
+      "sha256": "8ffe262dca337d9c73da4a0f22a02fa8a08b73c18b64caf89965b5d678483ea5"
+    },
+    {
+      "path": "experiments/validation/fetch_donors.py",
+      "sha256": "1e031ca19e63d0ef49e6be2d13eb69db1f62fbdd6326d9f53483c633dedd9bd4"
+    },
+    {
+      "path": "experiments/validation/fetch_screen.py",
+      "sha256": "99cc82c8e6556632bb4f92318001e1488bc3cf2cdcbddd3ba098d829c565fa8b"
+    },
+    {
+      "path": "experiments/validation/fit.sh",
+      "sha256": "6df612f35c77694bdaf4db4c3a6af2045e1f86de3e955090f3e229c8cb68f678"
+    },
+    {
+      "path": "experiments/validation/fit_classifiers.py",
+      "sha256": "4089eef2c70a73d12798b0e508a69e0efb503a395da29f2cff5b24ebebb88531"
+    },
+    {
+      "path": "experiments/validation/fit_sampling.py",
+      "sha256": "22501c1c3b13f81bc0e0aea2f3dcf4ad073a52ce749ea202da126214b7b77d02"
+    },
+    {
+      "path": "experiments/validation/fit_training.py",
+      "sha256": "350bff92e74aa25ae715bcf5c63fccdacc9d213b917d65639b064699f060880d"
+    },
+    {
+      "path": "experiments/validation/prepare_training.py",
+      "sha256": "9078e02de9efafb813162e764d244988913b535d5af692b2b568c9563bbf2a9d"
+    },
+    {
+      "path": "experiments/validation/primary_cells.py",
+      "sha256": "c2ac3aff93e8c33d8d04413a21070895f8b9d203e64cb808d7d6309e3d11505e"
+    },
+    {
+      "path": "experiments/validation/rankings.py",
+      "sha256": "d33a249a3c56bd6d84fdd91428c9499e9d4e8948b976627a5d934ceacd9b6c7e"
+    },
+    {
       "path": "figures/__init__.py",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
@@ -218,11 +346,11 @@
     },
     {
       "path": "figures/complexity.py",
-      "sha256": "9ea516b1d2ab94baca4bc09ebd6af34b155859d5852de1cb48f05617f8e3dd07"
+      "sha256": "08ef9e1dfa5af6ce1088b8ee0eee2fa464a05fc482ed65e569e1a07420acefa0"
     },
     {
       "path": "figures/drawing.py",
-      "sha256": "a772fc6b3cebc28813840d024373f457daeb020bb480e8a046be24a62e2e76d6"
+      "sha256": "4fcfa6a19d58464010566aa31174a211e43d23e340cb4e049e7ef6ba910c28b6"
     },
     {
       "path": "figures/kernel_ablation.py",
@@ -230,27 +358,27 @@
     },
     {
       "path": "figures/overview.py",
-      "sha256": "2ff1a72719cc8ec69c86f28daade77b550b40749952270dac86bf1f2ca86618e"
+      "sha256": "c38110958a5c03e38a959b7094da6965772d85f354173a71ccaf2ad61d5c032d"
     },
     {
       "path": "figures/precision.py",
-      "sha256": "9fe98d825b375fcefa1db7f1e435e271cccb7faf8063a457020f8467133cb944"
+      "sha256": "11caaac482c232b9a4f1b30007d4ef7ee81320031f89e430cfd8a5e317a00944"
     },
     {
       "path": "figures/recomputed_tables.py",
-      "sha256": "89cc06cae0b5ad879f8c6716612c769c305081b6dcaeda7ad3c6c09cd9aa190d"
+      "sha256": "71bf72b741ee9751a1e019da22ce2b0eb81b54826f680459c44097cf1a180be8"
     },
     {
       "path": "figures/render.py",
-      "sha256": "20af593d29a8c5873ebc49ff4f0fb0490b996014255b9f3c4117f897388d45a6"
+      "sha256": "b91484f24018b0dcef5c6a1afa4b9669f1151106b5073277da3d124b343f073b"
     },
     {
       "path": "figures/robustness.py",
-      "sha256": "31fa0b8fc7a06e33aad36a1b6d9fbb45a82c49e71688754e1dfec0f6431f49a6"
+      "sha256": "49b445f1602a4e58a3f9fd8b3bc4eed0ec2c036b8e9336117cc570d991e7a9da"
     },
     {
       "path": "figures/run.py",
-      "sha256": "9bcc2281d79f3b7ac15d595c10e78662768d02870107cf087ce63fb5e465c9f6"
+      "sha256": "efa2df3ae22f44fc8f2dff86c104ee8b7443a257d3c1024cd08994639893f2f9"
     },
     {
       "path": "figures/sensitivity.py",
@@ -258,15 +386,19 @@
     },
     {
       "path": "figures/tables.py",
-      "sha256": "b17b9b60323b15c4104d0b77ccd75f09aab94cb91e472b76d031ad8f220c5958"
+      "sha256": "f62db79673894bb72fba140389d915edd9d32fed1bf5c59f8c5aaea523cf6b51"
     },
     {
       "path": "figures/temporal.py",
-      "sha256": "bcad2799158730fea63606a1abfcc0f79983a2594bf38da652424f2b4ec9eaf3"
+      "sha256": "d0158ed55cafe66f29958e888705685095173d07c581b2e35788b1de9bb0030d"
     },
     {
       "path": "figures/trrust.py",
-      "sha256": "1abd13d0d3bcc676cf41f184a9cafe2a05498bbe4b5a8f9b9cce56475c5f1aee"
+      "sha256": "ad9f58552f7643530b0012f8905bb6bb64de45a07363405015c2392acc718134"
+    },
+    {
+      "path": "figures/validation_tables.py",
+      "sha256": "0c08a2699dd8b280b7e5cc82cdc57d2afb19dd80eae9a784c3452fbe0c3db587"
     },
     {
       "path": "preparation/README.md",
@@ -334,7 +466,7 @@
     },
     {
       "path": "pyproject.toml",
-      "sha256": "3f4084e2e852c8b72e2595d450b9c98d98f4df5e0a651fb8aeb44fabcc7a450c"
+      "sha256": "a525cfdabc978f3bfda79720feccfc58ac61ef7592354ad7e56cbe1219977de8"
     },
     {
       "path": "requirements.txt",
@@ -383,6 +515,10 @@
     {
       "path": "tests/test_trrust.py",
       "sha256": "830602e0d26eb3e9682b74a7d42a03fbbb87cd2cce8e4ea6f5f9acec11e5e5ac"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "sha256": "e417aeec956f8d8e7abc2447b2718112c1fde6292744e9aaa8314dbaf2cbae4f"
     }
   ]
 }

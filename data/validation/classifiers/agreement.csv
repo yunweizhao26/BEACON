@@ -1,0 +1,17 @@
+context,head,consensus_agreement
+k562,gp,0.9860531025166004
+k562,decoder,0.6536315290627623
+k562,logistic_concat,0.9883199583672385
+k562,logistic_interaction,0.6451221080097258
+tcell_resting,gp,0.9297423908488032
+tcell_resting,decoder,0.4788106231395491
+tcell_resting,logistic_concat,0.9568558538798532
+tcell_resting,logistic_interaction,0.5551168052841229
+tcell_stimulated,gp,0.9375436461212242
+tcell_stimulated,decoder,0.562615729164596
+tcell_stimulated,logistic_concat,0.9714230198586504
+tcell_stimulated,logistic_interaction,0.6766642484525435
+rpe1,gp,0.9849021616452023
+rpe1,decoder,0.6039302318226656
+rpe1,logistic_concat,0.9836985952493316
+rpe1,logistic_interaction,0.6238770954488826

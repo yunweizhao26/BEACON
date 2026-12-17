@@ -221,7 +221,19 @@ def ablations(build, completion):
     for i, (label, values) in enumerate(rows):
         if label.startswith("Prior") and not rows[i - 1][0].startswith("Prior"):
             lines.append(r"\midrule")
-        cells = [(r"\textbf{%.3f}" % v) if f"{v:.3f}" == f"{best[c]:.3f}" else f"{v:.3f}" for c, v in enumerate(values)]
+        cells = []
+        for c, value in enumerate(values):
+            # Keep distinct leaders visible when three decimal places mask a gap.
+            leaders = {
+                v[c] for _, v in rows if f"{v[c]:.3f}" == f"{best[c]:.3f}"
+            }
+            digits = 4 if value in leaders and len(leaders) > 1 else 3
+            text = f"{value:.{digits}f}"
+            cells.append(rf"\textbf{{{text}}}" if value == best[c] else text)
+        label = {
+            POP[0]: "Target popularity",
+            POP[1]: "Regulator popularity",
+        }.get(label, label)
         lines.append(" & ".join([label, *cells]) + r" \\")
     lines += [r"\bottomrule", r"\end{tabular*}", ""]
     build.table("ablations", "\n".join(lines), "pooled trapezoid AUPRC; all-TF mean AP",
